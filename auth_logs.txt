@@ -1,0 +1,285 @@
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T03:41:06Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T03:41:06Z"}
+{"args":[0.067472222],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T03:41:06Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T03:41:06Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:41:06Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:41:06Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T03:41:06Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T03:41:06Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T03:41:06Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T03:41:06Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T03:41:06Z","worker_type":"apiworker_index_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T03:41:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T03:41:06Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T03:41:06Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T03:43:07Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T03:43:07Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T03:43:07Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T03:43:07Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T03:43:07Z"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T03:43:07Z"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T03:43:07Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T03:43:08Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T03:43:08Z"}
+{"args":[0.024602568],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T03:43:08Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T03:43:08Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:43:08Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:43:08Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T03:43:08Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T03:43:08Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T03:43:08Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T03:43:08Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T03:43:08Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T03:43:08Z","worker_type":"apiworker_config_notifier"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T03:43:08Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T03:43:08Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T03:43:08Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T03:47:42Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T03:47:42Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T03:47:42Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T03:47:42Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T03:47:42Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T03:47:42Z"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T03:47:42Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T03:47:43Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T03:47:43Z"}
+{"args":[0.036652244],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T03:47:43Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T03:47:43Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:47:43Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:47:43Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T03:47:43Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T03:47:43Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T03:47:43Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T03:47:43Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T03:47:43Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T03:47:43Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T03:47:43Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T03:47:43Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T03:55:05Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T03:55:05Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T03:55:05Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T03:55:05Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T03:55:05Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T03:55:05Z"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T03:55:05Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T03:55:06Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T03:55:06Z"}
+{"args":[0.042521843],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T03:55:06Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T03:55:06Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:55:06Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:55:06Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T03:55:06Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T03:55:06Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T03:55:06Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T03:55:06Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T03:55:06Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T03:55:06Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T03:55:06Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T03:55:06Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T03:57:20Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T03:57:20Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T03:57:20Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T03:57:20Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T03:57:20Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T03:57:20Z"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T03:57:20Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T03:57:21Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T03:57:21Z"}
+{"args":[0.038940739],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T03:57:21Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T03:57:21Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:57:21Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T03:57:21Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T03:57:21Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T03:57:21Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T03:57:21Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T03:57:21Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T03:57:21Z","worker_type":"apiworker_template_cache"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T03:57:21Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T03:57:21Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T03:57:21Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T04:02:56Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T04:02:56Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T04:02:56Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T04:02:56Z","worker_type":"apiworker_template_cache"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T04:02:56Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T04:02:56Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T04:02:56Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T04:02:57Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T04:02:57Z"}
+{"args":[0.023635007],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T04:02:57Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T04:02:57Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:02:57Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:02:57Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T04:02:57Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T04:02:57Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T04:02:57Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T04:02:57Z","worker_type":"apiworker_template_cache"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T04:02:57Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T04:02:57Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T04:02:57Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T04:02:57Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T04:02:57Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T04:03:48Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_config_notifier"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_db_worker"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T04:03:48Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T04:03:48Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T04:03:48Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T04:03:48Z"}
+{"args":[0.02790986],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T04:03:48Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T04:03:48Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:03:48Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:03:48Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T04:03:48Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_template_cache"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T04:03:48Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_config_notifier"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T04:03:48Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T04:03:48Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T04:03:48Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T04:03:48Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T04:03:48Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker exited","time":"2026-02-23T04:09:46Z","worker_type":"apiworker_template_cache"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker exited","time":"2026-02-23T04:09:46Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier exited","time":"2026-02-23T04:09:46Z","worker_type":"apiworker_config_notifier"}
+{"component":"api","level":"info","msg":"http server closed","time":"2026-02-23T04:09:46Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker exited","time":"2026-02-23T04:09:46Z","worker_type":"apiworker_db_worker"}
+{"component":"apiworker","error":"context canceled","level":"error","msg":"background apiworker is exiting","time":"2026-02-23T04:09:46Z"}
+{"level":"info","msg":"received graceful shutdown signal","time":"2026-02-23T04:09:46Z"}
+{"level":"info","msg":"Go runtime metrics collection started","time":"2026-02-23T04:09:47Z"}
+{"component":"pop","level":"info","msg":"Migrations already up to date, nothing to apply","time":"2026-02-23T04:09:47Z"}
+{"args":[0.03134651],"component":"pop","level":"info","msg":"%.4f seconds","time":"2026-02-23T04:09:47Z"}
+{"count":0,"level":"info","msg":"GoTrue migrations applied successfully","time":"2026-02-23T04:09:47Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_ADMIN_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:09:47Z"}
+{"component":"api","level":"warning","msg":"DEPRECATION NOTICE: GOTRUE_JWT_DEFAULT_GROUP_NAME not supported by Supabase's GoTrue, will be removed soon","time":"2026-02-23T04:09:47Z"}
+{"level":"info","msg":"GoTrue API started on: 0.0.0.0:9999","time":"2026-02-23T04:09:47Z","version":"v2.186.0"}
+{"component":"apiworker","level":"info","msg":"apiworker: index worker started","time":"2026-02-23T04:09:47Z","worker_type":"apiworker_index_worker"}
+{"component":"apiworker","level":"info","msg":"apiworker: template cache worker started","time":"2026-02-23T04:09:47Z","worker_type":"apiworker_template_cache"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_unenrolled_notification","msg":"mailer: reloaded template type: mfa_factor_unenrolled_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"reauthentication","msg":"mailer: reloaded template type: reauthentication","time":"2026-02-23T04:09:47Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: db worker started","time":"2026-02-23T04:09:47Z","worker_type":"apiworker_db_worker"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"confirmation","msg":"mailer: reloaded template type: confirmation","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_changed_notification","msg":"mailer: reloaded template type: email_changed_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"magic_link","msg":"mailer: reloaded template type: magic_link","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_unlinked_notification","msg":"mailer: reloaded template type: identity_unlinked_notification","time":"2026-02-23T04:09:47Z"}
+{"component":"apiworker","level":"info","msg":"apiworker: config notifier started","time":"2026-02-23T04:09:47Z","worker_type":"apiworker_config_notifier"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"phone_changed_notification","msg":"mailer: reloaded template type: phone_changed_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"password_changed_notification","msg":"mailer: reloaded template type: password_changed_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"email_change","msg":"mailer: reloaded template type: email_change","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"identity_linked_notification","msg":"mailer: reloaded template type: identity_linked_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"mfa_factor_enrolled_notification","msg":"mailer: reloaded template type: mfa_factor_enrolled_notification","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"recovery","msg":"mailer: reloaded template type: recovery","time":"2026-02-23T04:09:47Z"}
+{"event":"templatemailer_reloader_template_update","level":"info","mail_type":"invite","msg":"mailer: reloaded template type: invite","time":"2026-02-23T04:09:47Z"}
+{"component":"apiworker","config_conn_max_idle_time":"0s","config_conn_max_lifetime":"0s","config_conn_percentage":0,"config_max_idle_pool_size":0,"config_max_pool_size":0,"level":"info","limit_conn_max_idle_time":"0s","limit_conn_max_lifetime":"0s","limit_max_idle_conns":0,"limit_max_open_conns":0,"limit_strategy":"fixed","msg":"applying connection limits to db using the \"fixed\" strategy","server_max_conns":100,"time":"2026-02-23T04:09:47Z","worker_type":"apiworker_db_worker"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:11:04Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"1c6fc53e-166e-4207-bd2c-75f0f322d2d6","time":"2026-02-23T04:11:04Z"}
+{"component":"api","duration":23530359,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"1c6fc53e-166e-4207-bd2c-75f0f322d2d6","status":500,"time":"2026-02-23T04:11:04Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:11:14Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"f58f1d51-670b-41cd-a228-d5a66e6780e3","time":"2026-02-23T04:11:14Z"}
+{"component":"api","duration":10667159,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"f58f1d51-670b-41cd-a228-d5a66e6780e3","status":500,"time":"2026-02-23T04:11:14Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:11:17Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"a51f2f04-d6f0-432c-b2a3-7fd60b4a577e","time":"2026-02-23T04:11:17Z"}
+{"component":"api","duration":13850030,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"a51f2f04-d6f0-432c-b2a3-7fd60b4a577e","status":500,"time":"2026-02-23T04:11:17Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:11:39Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"643f4038-ce54-4f6d-b40a-4bef94c25e60","time":"2026-02-23T04:11:39Z"}
+{"component":"api","duration":13782526,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"643f4038-ce54-4f6d-b40a-4bef94c25e60","status":500,"time":"2026-02-23T04:11:39Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:12:13Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"7a8c3803-392d-477e-9ca7-b21d3ad8568b","time":"2026-02-23T04:12:13Z"}
+{"component":"api","duration":10933600,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"7a8c3803-392d-477e-9ca7-b21d3ad8568b","status":500,"time":"2026-02-23T04:12:13Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:12:18Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"64e5544c-494a-460a-b1a5-201c15dca36f","time":"2026-02-23T04:12:18Z"}
+{"component":"api","duration":12058812,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"64e5544c-494a-460a-b1a5-201c15dca36f","status":500,"time":"2026-02-23T04:12:18Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:12:53Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"d5488f0f-3076-4dde-b43a-6f75ee866ba0","time":"2026-02-23T04:12:53Z"}
+{"component":"api","duration":10283220,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"d5488f0f-3076-4dde-b43a-6f75ee866ba0","status":500,"time":"2026-02-23T04:12:53Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:12:57Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"8b5d217c-9671-4a43-9b85-e5e49f251c7a","time":"2026-02-23T04:12:57Z"}
+{"component":"api","duration":12052030,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"8b5d217c-9671-4a43-9b85-e5e49f251c7a","status":500,"time":"2026-02-23T04:12:57Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:13:33Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"cc6c752c-b7af-4468-8efa-79fd4f345134","time":"2026-02-23T04:13:33Z"}
+{"component":"api","duration":9931920,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"cc6c752c-b7af-4468-8efa-79fd4f345134","status":500,"time":"2026-02-23T04:13:33Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:13:57Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"58b51d30-7650-4e0b-ae08-52cdfc91b0fb","time":"2026-02-23T04:13:57Z"}
+{"component":"api","duration":11554649,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"58b51d30-7650-4e0b-ae08-52cdfc91b0fb","status":500,"time":"2026-02-23T04:13:57Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:15:24Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"4b5e5bd5-1816-4877-be4e-b5e9c7e4ef4f","time":"2026-02-23T04:15:24Z"}
+{"component":"api","duration":10866404,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"4b5e5bd5-1816-4877-be4e-b5e9c7e4ef4f","status":500,"time":"2026-02-23T04:15:24Z"}
+{"level":"info","msg":"Request received external host in X-Forwarded-Host or Host headers, but the values have not been added to GOTRUE_MAILER_EXTERNAL_HOSTS and will not be used. To suppress this message add the host, or sanitize the headers before the request reaches Auth.","time":"2026-02-23T04:15:25Z","x_forwarded_host":"127.0.0.1","x_forwarded_proto":"http"}
+{"component":"api","error":"error finding user: sql: Scan error on column index 3, name \"confirmation_token\": converting NULL to string is unsupported","grant_type":"password","level":"error","method":"POST","msg":"500: Database error querying schema","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"1fbb135f-c4ee-4215-892b-ad04bcb0493a","time":"2026-02-23T04:15:25Z"}
+{"component":"api","duration":10089774,"error_code":"unexpected_failure","grant_type":"password","level":"info","method":"POST","msg":"request completed","path":"/token","referer":"http://127.0.0.1:3000","remote_addr":"172.20.0.1","request_id":"1fbb135f-c4ee-4215-892b-ad04bcb0493a","status":500,"time":"2026-02-23T04:15:25Z"}
